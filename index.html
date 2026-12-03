@@ -50,11 +50,11 @@ button,input,select{font:inherit;color:inherit}
 header.site{background:#fff;border-bottom:1px solid var(--line)}
 .site .wrap{display:flex;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
-.brand img{height:44px;width:auto;display:block}
+.brand img{height:40px;width:auto;display:block}
 .wordmark{display:none;font-family:var(--font-head);font-weight:800;color:var(--teal-tua);line-height:1.1;font-size:15px}
 .wordmark small{display:block;font-weight:700;color:var(--muted);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .brand .sep{width:1px;height:38px;background:var(--line)}
-.brand .title{font-family:var(--font-head);font-weight:800;font-size:17px;line-height:1.15}
+.brand .title{font-family:var(--font-head);font-weight:800;font-size:16px;line-height:1.2;color:var(--ink)}
 .brand .title span{display:block;font-family:var(--font-body);font-weight:400;font-size:12.5px;color:var(--muted)}
 .site nav{margin-left:auto;display:flex;gap:4px}
 .site nav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}
@@ -74,8 +74,11 @@ header.site{background:#fff;border-bottom:1px solid var(--line)}
 
 main{margin-top:-64px;position:relative;z-index:2;padding-bottom:48px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.note{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;background:#FFFDE6;border:1px solid #EDE88A;color:#4A4700;border-radius:12px;padding:10px 14px;margin-bottom:14px}
-.note b{white-space:nowrap}
+/* tautan bergaya ketentuan: serif miring bergaris bawah, menandai penekanan */
+.terms{font-family:Georgia,"Times New Roman",serif;font-style:italic;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;cursor:pointer;background:none;border:0;padding:0;color:inherit;font-size:inherit}
+.terms:hover{text-decoration-thickness:2px}
+.disclaimer{margin-top:12px;font-size:13px;color:#CFEDE8;max-width:760px}
+.disclaimer .terms{color:#fff}
 
 /* ---------- KPI ---------- */
 .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
@@ -92,7 +95,7 @@ main{margin-top:-64px;position:relative;z-index:2;padding-bottom:48px}
 
 /* ---------- Filters ---------- */
 .filters{margin-top:14px}
-.fgrid{display:grid;grid-template-columns:repeat(5,1fr) auto;gap:10px;align-items:end}
+.fgrid{display:grid;grid-template-columns:repeat(6,1fr) auto;gap:10px;align-items:end}
 .fgrid label{display:block}
 .fgrid label span{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px}
 select{width:100%;appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:#F8FBFB url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235E5B58' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;border-radius:10px;padding:10px 32px 10px 12px;font-size:14px}
@@ -105,7 +108,7 @@ select:focus{border-color:var(--turquoise-gelap)}
 .fbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
 
 /* ---------- Charts ---------- */
-.charts{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:14px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
 .charts .wide{grid-column:1 / -1}
 .charts>*,.grid>*,.kpis>*,.fgrid>*{min-width:0}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
@@ -128,6 +131,7 @@ select:focus{border-color:var(--turquoise-gelap)}
 /* ---------- Results ---------- */
 .rhead{display:flex;justify-content:space-between;align-items:baseline;margin:26px 0 10px;gap:12px;flex-wrap:wrap}
 .rhead h2{margin:0;font-size:21px;font-weight:800}
+.rhead p{margin:2px 0 0;font-size:13px;color:var(--muted)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
 .seg button{border:0;background:none;padding:7px 12px;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--teal-tua);color:#fff}
@@ -137,9 +141,11 @@ select:focus{border-color:var(--turquoise-gelap)}
 .card:focus-visible{outline:3px solid var(--turquoise-medium);outline-offset:2px}
 .ctop{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .badge{display:inline-flex;align-items:center;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;background:var(--tint);color:var(--teal-gelap)}
-.badge.b-Konferensi{background:#E3F7FA;color:#005E6B}
-.badge.b-Media{background:#F1F6DE;color:#4B5A00}
+.badge.b-Conference{background:#E3F7FA;color:#005E6B}
+.badge.b-Briefing{background:#F1F6DE;color:#4B5A00}
 .badge.b-Doorstop{background:#EEEDEC;color:#4A4846}
+.badge.draft{background:#FFF4D6;color:#7A5300;border:1px dashed #E0B550}
+.bgroup{display:flex;gap:6px;flex-wrap:wrap}
 .date{font-size:12.5px;color:var(--muted);white-space:nowrap}
 .card h3{margin:0;font-size:16.5px;line-height:1.3;font-weight:800}
 .meta{font-size:12.5px;color:var(--muted)}
@@ -192,19 +198,34 @@ dl.m .full{grid-column:1/-1}
 .rel button:first-child{border-top:0}
 .rel button:hover{background:#F7FBFB}
 .rel small{color:var(--muted);white-space:nowrap}
+.docs{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.docs .lbl{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-gelap)}
+.docs ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.docs a.doc{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.docs a.doc:hover{border-color:#A9DDD5;background:#F7FBFB}
+.docs .ic{flex:0 0 34px;height:34px;border-radius:8px;display:grid;place-items:center;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-tua)}
+.docs .ic.pdf{background:#B3261E}.docs .ic.pptx{background:#C4511F}
+.docs .fn{font-size:13.5px;font-weight:600;word-break:break-word}
+.docs .fn small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.docs .go{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--teal-gelap);white-space:nowrap}
+.docs .foot{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.stnote{font-size:13px;background:#FFF8E6;border:1px solid #F0DCA0;color:#5C4300;border-radius:10px;padding:8px 12px}
+.prose h3{font-family:var(--font-head);font-size:15px;margin:14px 0 4px}
+.prose h3:first-child{margin-top:0}
+.prose p,.prose li{font-size:14px;margin:0 0 6px;color:#3D4747}
+.prose ul{margin:0 0 6px;padding-left:18px}
 
-footer{border-top:1px solid var(--line);background:#fff;font-size:12.5px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
-#about{scroll-margin-top:16px}
-.about{margin-top:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:14px;font-size:14px}
-.about h2{margin:0 0 6px;font-size:17px;font-weight:800}
-.about p{margin:0 0 8px}
-.swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.sw{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
-.sw i{width:18px;height:18px;border-radius:5px;border:1px solid rgba(0,0,0,.08)}
+footer{border-top:1px solid var(--line);background:#fff;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.fbrand{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink);line-height:1.35}
+.fbrand img{height:30px;width:auto}
+.fbrand small{display:block;color:var(--muted);font-size:12px}
+.credit{font-size:11.5px;color:var(--muted);text-align:right;max-width:520px;line-height:1.5}
+.credit .terms{font-size:12.5px;color:var(--ink)}
 
-/* embed mode (?embed=1): tanpa header/footer, untuk iframe di situs Kemenkes */
-body.embed header.site,body.embed .stripe,body.embed footer,body.embed .about{display:none}
+/* mode sematan (?embed=1): untuk dipasang sebagai iframe di situs Kemenkes.
+   Navigasi disembunyikan; logo dan kredit tetap tampil. */
+body.embed .site nav{display:none}
 body.embed .hero{padding-top:24px}
 
 @media (max-width:1000px){
@@ -212,7 +233,6 @@ body.embed .hero{padding-top:24px}
   .fgrid{grid-template-columns:repeat(3,1fr)}
   .charts{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(2,1fr)}
-  .about{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   .kpis{grid-template-columns:repeat(2,1fr)}
@@ -221,50 +241,49 @@ body.embed .hero{padding-top:24px}
   .grid{grid-template-columns:1fr}
   .site nav{display:none}
   .brand .sep,.brand .title span{display:none}
+  .brand .title{font-size:13.5px}
+  .credit{text-align:left}
   dl.m{grid-template-columns:1fr}
   .dialog{top:auto;bottom:0;left:0;transform:none;width:100%;max-height:92%;border-radius:20px 20px 0 0}
   .list .hide-sm{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media print{.hero:after,.filters,.charts,.search,.site nav,.seg{display:none}main{margin-top:0}}
+@media print{.hero:after,.filters,.charts,.search,.site nav,.seg,.disclaimer{display:none}main{margin-top:0}}
 </style>
 </head>
 <body>
-<a class="sr" href="#hasil">Lewati ke daftar pointers</a>
+<a class="sr" href="#hasil">Lewati ke katalog arsip</a>
 <div class="stripe" aria-hidden="true"></div>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Arsip Pointers Pimpinan, beranda">
-      <!-- Letakkan file logo resmi di assets/logo-kemenkes.png. Bila belum ada, wordmark teks ditampilkan. -->
+    <a class="brand" href="./" aria-label="Biro Komunikasi dan Informasi Publik, Kementerian Kesehatan">
       <img src="assets/logo-kemenkes.png" alt="Kementerian Kesehatan" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
       <span class="wordmark">Kementerian Kesehatan<small>Republik Indonesia</small></span>
       <span class="sep" aria-hidden="true"></span>
-      <span class="title">Arsip Pointers Pimpinan<span>Perpustakaan Kemenkes · Biro Komunikasi dan Informasi Publik</span></span>
+      <span class="title">Biro Komunikasi dan Informasi Publik<span>Sekretariat Jenderal · Kementerian Kesehatan RI</span></span>
     </a>
     <nav aria-label="Navigasi">
       <a href="#ringkasan">Ringkasan</a>
-      <a href="#hasil">Daftar Pointers</a>
-      <a href="#about">Tentang Data</a>
+      <a href="#hasil">Katalog Arsip</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow"><i></i>Memori kelembagaan</div>
-    <h1>Pokok arahan pimpinan, mudah ditemukan kembali</h1>
-    <p>Telusuri talking points dan briefing sheet pimpinan untuk wawancara, konferensi pers, dan kegiatan media lainnya, berdasarkan topik, pimpinan, unit penyusun, dan waktu.</p>
+    <div class="eyebrow"><i></i>Arsip Pointers Pimpinan</div>
+    <h1>Pokok arahan pimpinan, terdokumentasi dan mudah ditelusuri</h1>
+    <p>Katalog bahan pimpinan (pointers dan brief) untuk wawancara, konferensi pers, dan kegiatan media lainnya. Telusuri berdasarkan topik, pimpinan, unit penyusun, dan waktu, lalu buka dokumen aslinya.</p>
     <div class="search" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <label class="sr" for="q">Cari pointers</label>
       <input id="q" type="search" autocomplete="off" placeholder="Cari topik, arahan, media, atau kode dokumen, misalnya: TB, CKG, WHO">
     </div>
+    <p class="disclaimer">Isi arsip merupakan bahan persiapan pimpinan, bukan transkrip pernyataan. Dengan menggunakan halaman ini, Anda memahami <button class="terms" type="button" data-terms>Ketentuan Penggunaan &amp; Tentang Data</button>.</p>
   </div>
 </section>
 
 <main class="wrap" id="ringkasan">
-  <div class="note" role="note"><b>Perlu diketahui.</b><span>Isi halaman ini adalah <strong>bahan persiapan pimpinan</strong> (talking points dan briefing sheet), bukan transkrip pernyataan yang disampaikan. Hanya dokumen berstatus Final yang ditampilkan.</span></div>
-
   <section class="kpis" aria-label="Ringkasan angka">
     <div class="kpi"><div class="lbl">Kegiatan</div><div class="val" id="kKeg">0</div><div class="sub" id="kKegSub"></div></div>
     <div class="kpi"><div class="lbl">Butir arahan</div><div class="val" id="kArh">0</div><div class="sub">pokok pesan terdokumentasi</div></div>
@@ -277,22 +296,27 @@ body.embed .hero{padding-top:24px}
     <div class="fgrid">
       <label><span>Jenis kegiatan</span><select id="fJenis"></select></label>
       <label><span>Pimpinan</span><select id="fPimpinan"></select></label>
-      <label><span>Unit penyusun</span><select id="fUnit"></select></label>
+      <label><span>Unit penyusun bahan</span><select id="fUnit"></select></label>
       <label><span>Topik</span><select id="fTopik"></select></label>
       <label><span>Tahun</span><select id="fTahun"></select></label>
+      <label><span>Status dokumen</span><select id="fStatus"></select></label>
       <button class="btn" id="reset" type="button">Reset</button>
     </div>
     <div class="fbar"><div id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div><span class="count" id="count" aria-live="polite"></span></div>
   </section>
 
   <section class="charts" aria-label="Visualisasi">
-    <div class="panel">
+    <div class="panel wide">
       <div class="ph"><h2>Kegiatan per bulan</h2><small>mengikuti filter</small></div>
-      <div class="cbox"><canvas id="cBulan" role="img" aria-label="Grafik batang jumlah kegiatan per bulan"></canvas></div>
+      <div class="cbox" style="height:220px"><canvas id="cBulan" role="img" aria-label="Grafik batang jumlah kegiatan per bulan"></canvas></div>
     </div>
     <div class="panel">
-      <div class="ph"><h2>Jenis kegiatan & pimpinan</h2><small>klik batang untuk memfilter</small></div>
-      <div class="cbox"><canvas id="cJenis" role="img" aria-label="Grafik jumlah kegiatan per jenis dan per pimpinan"></canvas></div>
+      <div class="ph"><h2>Jenis kegiatan</h2><small>klik batang untuk memfilter</small></div>
+      <div class="cbox" style="height:210px"><canvas id="cJenis" role="img" aria-label="Grafik jumlah kegiatan per jenis kegiatan"></canvas></div>
+    </div>
+    <div class="panel">
+      <div class="ph"><h2>Pimpinan</h2><small>klik batang untuk memfilter</small></div>
+      <div class="cbox" style="height:210px"><canvas id="cPim" role="img" aria-label="Grafik jumlah kegiatan per pimpinan"></canvas></div>
     </div>
     <div class="panel wide">
       <div class="ph"><h2>Peta isu: topik dari waktu ke waktu</h2><small>angka = jumlah kegiatan · klik sel untuk memfilter</small></div>
@@ -301,9 +325,9 @@ body.embed .hero{padding-top:24px}
     </div>
   </section>
 
-  <section id="hasil" aria-label="Daftar pointers">
+  <section id="hasil" aria-label="Katalog arsip">
     <div class="rhead">
-      <h2>Daftar pointers</h2>
+      <div><h2>Katalog Arsip</h2><p>Pilih kegiatan untuk membaca ringkasan pokok arahan dan membuka dokumen aslinya.</p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <label class="sr" for="fSort">Urutkan</label>
         <select id="fSort" style="width:auto"><option value="desc">Terbaru</option><option value="asc">Terlama</option></select>
@@ -315,34 +339,15 @@ body.embed .hero{padding-top:24px}
     </div>
     <div class="grid" id="grid"></div>
     <div class="list" id="list"></div>
-    <div class="empty" id="empty"><div class="head" style="font-weight:800;font-size:17px">Tidak ada pointers yang cocok</div><p style="margin:6px 0 0;color:var(--muted)">Coba kata kunci lain atau reset filter.</p></div>
+    <div class="empty" id="empty"><div class="head" style="font-weight:800;font-size:17px">Tidak ada arsip yang cocok</div><p style="margin:6px 0 0;color:var(--muted)">Coba kata kunci lain atau reset filter.</p></div>
   </section>
 
-  <section class="about" id="about">
-    <div class="panel">
-      <h2>Tentang data</h2>
-      <p>Data dihimpun dari dokumen bahan pimpinan (talking points, briefing sheet, dan bahan paparan) yang dikelola Perpustakaan Kemenkes sebagai memori kelembagaan. Butir arahan adalah ringkasan pokok pesan dalam dokumen.</p>
-      <p><b>Pimpinan</b> diisi sesuai yang tertulis di dokumen. Bila hanya disimpulkan dari isi atau lokasi, diberi tanda <span class="inf">disimpulkan</span>. Bila tidak ada petunjuk, ditulis "Belum diketahui".</p>
-      <p><b>Unit penyusun</b> diambil dari bagian "Penulis" pada dokumen, ditulis sesuai singkatan aslinya.</p>
-      <p style="margin:0;color:var(--muted)" id="updated"></p>
-    </div>
-    <div class="panel">
-      <h2>Identitas visual</h2>
-      <p>Warna mengikuti palet resmi Pedoman Identitas Kementerian Kesehatan (KMK HK.01.07/Menkes/5/2024), dikonversi dari CMYK ke tampilan layar.</p>
-      <div class="swatches">
-        <span class="sw"><i style="background:var(--turquoise-gelap)"></i>Turquoise Gelap</span>
-        <span class="sw"><i style="background:var(--hijau-kuning)"></i>Hijau Kuning</span>
-        <span class="sw"><i style="background:var(--turquoise-medium)"></i>Turquoise Medium</span>
-        <span class="sw"><i style="background:var(--abu)"></i>Abu-Abu</span>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Perpustakaan Kementerian Kesehatan RI · Biro Komunikasi dan Informasi Publik</span>
-    <span>Prototipe internal, bukan kanal informasi resmi Kementerian Kesehatan</span>
+    <div class="fbrand"><img src="assets/logo-kemenkes.png" alt="" aria-hidden="true"><div><b>Biro Komunikasi dan Informasi Publik</b><small>Kementerian Kesehatan Republik Indonesia</small></div></div>
+    <div class="credit">Dikelola oleh Tim Kerja Pengelolaan Perpustakaan bersama Tim Kerja Hubungan Media dan Kelembagaan.<br><button class="terms" type="button" data-terms>Ketentuan Penggunaan &amp; Tentang Data</button> · <span id="updated"></span></div>
   </div>
 </footer>
 
@@ -409,21 +414,23 @@ async function fromSheet(url) {
     return {
       kode: g(r,'Kode Dokumen'), tanggal, tahun: y, waktu: '', nama: g(r,'Nama Kegiatan'), jenis: g(r,'Jenis Kegiatan'),
       pengundang: g(r,'Pihak Pengundang'), mode: '', lokasi: g(r,'Lokasi'), pimpinan: g(r,'Pimpinan') || 'Belum diketahui',
-      pimpinan_ket: g(r,'Keterangan Pimpinan'), jenis_dokumen: g(r,'Jenis Dokumen'), versi: g(r,'Versi'), file: g(r,'Nama File'),
-      pendukung: [], unit: split(g(r,'Unit Penyusun'), ';'), topik: split(g(r,'Topik'), ';'),
+      pimpinan_ket: g(r,'Keterangan Pimpinan'), jenis_dokumen: g(r,'Jenis Dokumen'), versi: g(r,'Versi'),
+      unit: split(g(r,'Unit Penyusun Bahan'), ';'), topik: split(g(r,'Topik'), ';'),
       ringkasan: g(r,'Deskripsi Singkat'), arahan: split(g(r,'Pokok Arahan'), /\n/), kata: split(g(r,'Kata Kunci'), ','),
-      _status: g(r,'Status')
+      status: g(r,'Status') || 'Final', bulan: g(r,'Bulan'), catatan_status: '', folder_url: g(r,'Folder Kegiatan'),
+      dokumen: g(r,'Link Dokumen') ? [{ nama: 'Dokumen utama', url: g(r,'Link Dokumen'), peran: 'Dokumen utama' }] : []
     };
-  }).filter(d => !d._status || d._status === 'Final');
+  });
 }
 
 /* ---------- filters ---------- */
 const FILTERS = [
   { el:'fJenis',    label:'Semua jenis',    get:d => [d.jenis] },
   { el:'fPimpinan', label:'Semua pimpinan', get:d => [d.pimpinan] },
-  { el:'fUnit',     label:'Semua unit',     get:d => d.unit.filter(u => u !== 'Belum tercantum') },
+  { el:'fUnit',     label:'Semua unit',     get:d => d.unit },
   { el:'fTopik',    label:'Semua topik',    get:d => d.topik },
   { el:'fTahun',    label:'Semua tahun',    get:d => [d.tahun] },
+  { el:'fStatus',   label:'Semua status',   get:d => [d.status] },
 ];
 function buildFilters() {
   FILTERS.forEach(f => {
@@ -440,13 +447,13 @@ function filtered() {
   return DATA.filter(d => {
     for (const f of FILTERS) { const v = $(f.el).value; if (v && !f.get(d).includes(v)) return false; }
     if (!terms.length) return true;
-    const hay = norm([d.kode,d.nama,d.jenis,d.pengundang,d.lokasi,d.pimpinan,d.ringkasan,d.jenis_dokumen,...d.unit,...d.topik,...d.arahan,...d.kata].join(' '));
+    const hay = norm([d.kode,d.nama,d.jenis,d.pengundang,d.lokasi,d.pimpinan,d.ringkasan,d.jenis_dokumen,d.status,...d.unit,...d.topik,...d.arahan,...d.kata,...(d.dokumen||[]).map(x => x.nama)].join(' '));
     return terms.every(t => hay.includes(t));
   }).sort((a,b) => dir * a.tanggal.localeCompare(b.tanggal));
 }
 
 /* ---------- charts ---------- */
-let cBulan, cJenis;
+let cBulan, cJenis, cPim;
 const HAS_CHART = typeof window.Chart !== 'undefined';
 function initCharts() {
   if (!HAS_CHART) { document.querySelectorAll('.cbox').forEach(b => b.innerHTML = '<p style="color:var(--muted)">Grafik tidak dapat dimuat.</p>'); return; }
@@ -458,15 +465,31 @@ function initCharts() {
     options:{ maintainAspectRatio:false, plugins:{ legend:{display:false}, tooltip:{ callbacks:{ label:c => `${c.parsed.y} kegiatan` } } },
       scales:{ y:{ beginAtZero:true, ticks:{precision:0}, grid:{color:'#EAF0F0'} }, x:{ grid:{display:false} } } }
   });
-  cJenis = new Chart($('cJenis'), {
+  cJenis = hbar('cJenis', 'fJenis');
+  cPim = hbar('cPim', 'fPimpinan');
+}
+const SHORT = k => k.replace('Wakil Menteri Kesehatan','Wakil Menkes').replace('Menteri Kesehatan','Menkes');
+function hbar(canvas, el) {
+  const ch = new Chart($(canvas), {
     type:'bar',
-    data:{ labels:[], keys:[], datasets:[{ data:[], backgroundColor:[], borderRadius:6, maxBarThickness:20 }] },
+    data:{ labels:[], keys:[], datasets:[{ data:[], backgroundColor:[], borderRadius:6, maxBarThickness:22 }] },
     options:{ indexAxis:'y', maintainAspectRatio:false,
-      plugins:{ legend:{display:false}, tooltip:{ callbacks:{ title:c => cJenis.data.keys[c[0].dataIndex][1], label:c => `${c.parsed.x} kegiatan` } } },
+      plugins:{ legend:{display:false}, tooltip:{ callbacks:{ title:c => ch.data.keys[c[0].dataIndex], label:c => `${c.parsed.x} kegiatan` } } },
       scales:{ x:{ beginAtZero:true, ticks:{precision:0}, grid:{color:'#EAF0F0'} }, y:{ grid:{display:false}, ticks:{ autoSkip:false } } },
-      onClick:(e, els) => { if (els.length) { const [el, v] = cJenis.data.keys[els[0].index]; setFilter(el, v); } },
+      onClick:(e, els) => { if (els.length) setFilter(el, ch.data.keys[els[0].index]); },
       onHover:(e, els) => { e.native.target.style.cursor = els.length ? 'pointer' : 'default'; } }
   });
+  ch._el = el; return ch;
+}
+function fillBar(ch, rows, fn, color) {
+  const cc = {}; rows.forEach(d => fn(d).forEach(v => cc[v] = (cc[v]||0) + 1));
+  const e = Object.entries(cc).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],'id'));
+  const sel = $(ch._el).value;
+  ch.data.keys = e.map(x => x[0]);
+  ch.data.labels = e.map(x => SHORT(x[0]));
+  ch.data.datasets[0].data = e.map(x => x[1]);
+  ch.data.datasets[0].backgroundColor = e.map(x => sel && sel !== x[0] ? '#CFE9E5' : color);
+  ch.update();
 }
 function monthRange(keys) {
   if (!keys.length) return [];
@@ -482,21 +505,8 @@ function updateCharts(rows) {
   cBulan.data.datasets[0].data = months.map(k => c[k] || 0);
   cBulan.update();
 
-  const keys = [], vals = [], cols = [];
-  const group = (el, fn, color) => {
-    const cc = {}; rows.forEach(d => fn(d).forEach(v => cc[v] = (cc[v]||0) + 1));
-    Object.entries(cc).sort((a,b) => b[1]-a[1]).forEach(([k,v]) => {
-      keys.push([el,k]); vals.push(v);
-      cols.push($(el).value && $(el).value !== k ? '#CFE9E5' : color);
-    });
-  };
-  group('fJenis', d => [d.jenis], '#007984');
-  group('fPimpinan', d => [d.pimpinan], '#08B6CC');
-  cJenis.data.keys = keys;
-  cJenis.data.labels = keys.map(([el,k]) => (el === 'fPimpinan' ? '👤 ' : '') + k.replace('Wakil Menteri Kesehatan','Wamenkes').replace('Menteri Kesehatan','Menkes'));
-  cJenis.data.datasets[0].data = vals;
-  cJenis.data.datasets[0].backgroundColor = cols;
-  cJenis.update();
+  fillBar(cJenis, rows, d => [d.jenis], '#007984');
+  fillBar(cPim, rows, d => [d.pimpinan], '#08B6CC');
 }
 function heatmap(rows) {
   const months = monthRange(uniq(DATA.map(d => d.tanggal.slice(0,7))));
@@ -520,10 +530,11 @@ $('heat').addEventListener('click', e => {
 
 /* ---------- render ---------- */
 const badge = j => `<span class="badge b-${esc(j.split(' ').pop())}">${esc(j)}</span>`;
+const stBadge = d => d.status === 'Draft' ? '<span class="badge draft" title="Dokumen masih dapat berubah">Draft</span>' : '';
 function card(d) {
   const a = d.arahan.slice(0,3), more = d.arahan.length - a.length;
   return `<button class="card" type="button" data-kode="${esc(d.kode)}" aria-label="Buka detail: ${esc(d.nama)}">
-    <div class="ctop">${badge(d.jenis)}<span class="date">${fmtTgl(d.tanggal)}</span></div>
+    <div class="ctop"><span class="bgroup">${badge(d.jenis)}${stBadge(d)}</span><span class="date">${fmtTgl(d.tanggal)}</span></div>
     <h3>${esc(d.nama)}</h3>
     <div class="meta"><b>${esc(d.pimpinan)}</b>${isInferred(d) ? '<span class="inf">disimpulkan</span>' : ''} · ${esc(d.pengundang)}</div>
     <div class="arahan"><div class="lbl">Pokok arahan</div>
@@ -535,14 +546,15 @@ function card(d) {
 }
 function table(rows) {
   return `<table><thead><tr><th>Tanggal</th><th>Kegiatan</th><th class="hide-sm">Pimpinan</th><th class="hide-sm">Topik</th><th class="hide-sm">Kode</th></tr></thead><tbody>${
-    rows.map(d => `<tr data-kode="${esc(d.kode)}" tabindex="0"><td style="white-space:nowrap">${fmtTgl(d.tanggal)}</td><td><b>${esc(d.nama)}</b><div class="meta">${esc(d.jenis)} · ${esc(d.pengundang)}</div></td>
+    rows.map(d => `<tr data-kode="${esc(d.kode)}" tabindex="0"><td style="white-space:nowrap">${fmtTgl(d.tanggal)}</td><td><b>${esc(d.nama)}</b> ${stBadge(d)}<div class="meta">${esc(d.jenis)} · ${esc(d.pengundang)}</div></td>
       <td class="hide-sm">${esc(d.pimpinan)}</td><td class="hide-sm">${esc(d.topik.join(', '))}</td><td class="hide-sm code">${esc(d.kode)}</td></tr>`).join('')}</tbody></table>`;
 }
 let VIEW = 'grid';
 function render() {
   const rows = filtered();
   $('kKeg').textContent = rows.length;
-  $('kKegSub').textContent = `dari ${DATA.length} kegiatan tercatat`;
+  const nd = rows.filter(d => d.status === 'Draft').length;
+  $('kKegSub').textContent = nd ? `${rows.length - nd} final · ${nd} draft` : `dari ${DATA.length} kegiatan tercatat`;
   $('kArh').textContent = rows.reduce((n,d) => n + d.arahan.length, 0);
   $('kTop').textContent = new Set(rows.flatMap(d => d.topik)).size;
   const pim = new Set(rows.map(d => d.pimpinan).filter(p => p !== 'Belum diketahui'));
@@ -571,6 +583,47 @@ function related(d) {
     .map(x => ({ x, s: x.topik.filter(t => d.topik.includes(t)).length * 2 + (x.pimpinan === d.pimpinan && d.pimpinan !== 'Belum diketahui' ? 1 : 0) }))
     .filter(r => r.s > 1).sort((a,b) => b.s - a.s || b.x.tanggal.localeCompare(a.x.tanggal)).slice(0,4).map(r => r.x);
 }
+function docs(d) {
+  const list = d.dokumen || [];
+  if (!list.length) return `<div class="docs"><div class="lbl">Dokumen asli</div><p class="foot" style="margin-top:6px">Dokumen asli kegiatan ini belum tersedia di folder arsip.</p></div>`;
+  const ext = n => (n.split('.').pop() || '').toLowerCase();
+  return `<div class="docs"><div class="lbl">Dokumen asli</div><ul>${list.map(x => `<li><a class="doc" href="${esc(x.url)}" target="_blank" rel="noopener">
+      <span class="ic ${esc(ext(x.nama))}" aria-hidden="true">${esc(ext(x.nama).toUpperCase())}</span>
+      <span class="fn">${esc(x.nama)}<small>${esc(x.peran)}</small></span><span class="go">Buka ↗</span></a></li>`).join('')}</ul>
+    ${d.folder_url ? `<div class="foot">Semua versi dan lampiran ada di <a href="${esc(d.folder_url)}" target="_blank" rel="noopener">folder kegiatan</a> (Google Drive).</div>` : ''}</div>`;
+}
+function openTerms(push = true) {
+  lastFocus = document.activeElement;
+  $('mBody').innerHTML = `
+    <div class="dhead"><div><h2 id="mTitle">Ketentuan Penggunaan &amp; Tentang Data</h2></div>
+      <div class="acts"><button class="icon" type="button" data-close aria-label="Tutup">✕</button></div></div>
+    <div class="dbody prose">
+      <div>
+      <h3>Sifat isi</h3>
+      <p>Arsip ini memuat <b>bahan persiapan pimpinan</b> (pointers, brief, dan bahan paparan) yang disusun sebelum kegiatan media. Isinya bukan transkrip dan belum tentu sama dengan pernyataan yang akhirnya disampaikan. Untuk mengutip pernyataan resmi, gunakan siaran pers atau rekaman kegiatan.</p>
+      <h3>Status dokumen</h3>
+      <ul><li><b>Final</b>: versi yang dipakai pimpinan.</li><li><b>Draft</b>: dokumen masih dapat berubah atau belum lengkap. Ditandai label kuning.</li></ul>
+      <h3>Cara data disusun</h3>
+      <ul>
+        <li><b>Pokok arahan</b> adalah ringkasan butir pesan dalam dokumen, disusun oleh pengelola arsip.</li>
+        <li><b>Pimpinan</b> ditulis sesuai jabatan yang tertera pada dokumen. Bila hanya disimpulkan dari isi atau lokasi, diberi tanda <span class="inf">disimpulkan</span>. Bila tidak ada petunjuk, ditulis "Belum diketahui".</li>
+        <li><b>Unit penyusun bahan</b> diambil dari bagian penulis pada dokumen, sesuai singkatan aslinya.</li>
+        <li><b>Kode dokumen</b> bersifat unik per dokumen dan dipakai untuk menautkan katalog dengan arsip.</li>
+      </ul>
+      <h3>Dokumen asli</h3>
+      <p>Dokumen asli disimpan di <a href="${esc(META.folder_arsip || '#')}" target="_blank" rel="noopener">folder arsip Google Drive</a>, dikelompokkan per tahun dan per kegiatan. Revisi disimpan sebagai versi baru (V1, V2, dan seterusnya), bukan menimpa versi lama.</p>
+      <h3>Pengelola</h3>
+      <p>Dikelola oleh Tim Kerja Pengelolaan Perpustakaan bersama Tim Kerja Hubungan Media dan Kelembagaan, Biro Komunikasi dan Informasi Publik, Kementerian Kesehatan RI. Halaman ini merupakan sarana penelusuran arsip, bukan kanal informasi resmi Kementerian Kesehatan.</p>
+      <p style="color:var(--muted)">${META.diperbarui ? 'Data diperbarui ' + (/^\d{4}-/.test(META.diperbarui) ? fmtTgl(META.diperbarui) : esc(META.diperbarui)) + '.' : ''}</p>
+      </div>
+    </div>`;
+  $('modal').classList.add('open'); $('modal').setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+  if (push && location.hash !== '#ketentuan') history.pushState(null, '', '#ketentuan');
+  $('mBody').scrollTop = 0;
+  $('mBody').querySelector('[data-close]').focus();
+}
+document.addEventListener('click', e => { if (e.target.closest('[data-terms]')) openTerms(); });
 let lastFocus = null;
 function openDetail(kode, push = true) {
   const d = DATA.find(x => x.kode === kode); if (!d) return;
@@ -578,24 +631,24 @@ function openDetail(kode, push = true) {
   const rel = related(d);
   const row = (k, v, cls='') => v ? `<div class="${cls}"><dt>${k}</dt><dd>${v}</dd></div>` : '';
   $('mBody').innerHTML = `
-    <div class="dhead"><div>${badge(d.jenis)}<h2 id="mTitle">${esc(d.nama)}</h2></div>
+    <div class="dhead"><div><span class="bgroup">${badge(d.jenis)}${stBadge(d)}</span><h2 id="mTitle">${esc(d.nama)}</h2></div>
       <div class="acts"><button class="icon" id="copy" type="button">Salin tautan</button><button class="icon" type="button" data-close aria-label="Tutup">✕</button></div></div>
     <div class="dbody">
+      ${d.status === 'Draft' ? `<div class="stnote"><b>Status: Draft.</b> ${esc(d.catatan_status || 'Dokumen masih dapat berubah.')}</div>` : ''}
       <p class="lead">${esc(d.ringkasan)}</p>
       <div class="ol"><div class="lbl" style="font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-gelap)">Pokok arahan</div>
         <ol>${d.arahan.map(a => `<li><span>${esc(a)}</span></li>`).join('')}</ol></div>
+      ${docs(d)}
       <dl class="m">
         ${row('Pimpinan', esc(d.pimpinan) + (isInferred(d) ? '<span class="inf">disimpulkan</span>' : ''))}
         ${row('Tanggal', fmtTgl(d.tanggal) + (d.waktu ? ', ' + esc(d.waktu) : ''))}
         ${row('Pihak pengundang', esc(d.pengundang))}
-        ${row('Lokasi', esc(d.lokasi) + (d.mode && d.mode !== 'Belum diketahui' ? ' · ' + esc(d.mode) : ''))}
-        ${row('Unit penyusun', esc(d.unit.join(', ')))}
+        ${d.lokasi && d.lokasi !== '-' ? row('Lokasi', esc(d.lokasi) + (d.mode ? ' · ' + esc(d.mode) : '')) : ''}
+        ${row('Unit penyusun bahan', esc(d.unit.join(', ') || 'Tidak tercantum'))}
         ${row('Dokumen', esc(d.jenis_dokumen) + ' · ' + esc(d.versi))}
         ${row('Kode dokumen', `<span class="code" style="font-size:13px">${esc(d.kode)}</span>`)}
         ${row('Topik', esc(d.topik.join(', ')))}
         ${row('Keterangan pimpinan', esc(d.pimpinan_ket), 'full')}
-        ${row('Nama file arsip', esc(d.file), 'full')}
-        ${d.pendukung && d.pendukung.length ? row('Dokumen pendukung', esc(d.pendukung.join('; ')), 'full') : ''}
       </dl>
       <div class="tags">${d.kata.map(k => `<button class="tag" type="button" data-q="${esc(k)}" style="border:0;cursor:pointer">#${esc(k)}</button>`).join('')}</div>
       ${rel.length ? `<div><div class="head" style="font-weight:800;margin-bottom:8px">Kegiatan terkait</div><div class="rel">${
@@ -629,7 +682,8 @@ document.addEventListener('keydown', e => {
     else if (!e.shiftKey && document.activeElement === f[f.length-1]) { e.preventDefault(); f[0].focus(); }
   }
 });
-window.addEventListener('popstate', () => { const k = decodeURIComponent(location.hash.slice(1)); k ? openDetail(k, false) : closeDetail(false); });
+function route() { const k = decodeURIComponent(location.hash.slice(1)); if (k === 'ketentuan') openTerms(false); else if (DATA.some(d => d.kode === k)) openDetail(k, false); else closeDetail(false); }
+window.addEventListener('popstate', route);
 
 /* ---------- events ---------- */
 $('grid').addEventListener('click', e => { const c = e.target.closest('[data-kode]'); if (c) openDetail(c.dataset.kode); });
@@ -650,9 +704,9 @@ document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click'
 (async () => {
   await load();
   try { const v = localStorage.getItem('pointers-view'); if (v) { VIEW = v; document.querySelectorAll('[data-view]').forEach(x => x.setAttribute('aria-pressed', x.dataset.view === v)); } } catch {}
-  $('updated').textContent = META.diperbarui ? `Data diperbarui: ${/^\d{4}-/.test(META.diperbarui) ? fmtTgl(META.diperbarui) : META.diperbarui}.` : '';
+  $('updated').textContent = META.diperbarui ? `Data diperbarui ${/^\d{4}-/.test(META.diperbarui) ? fmtTgl(META.diperbarui) : META.diperbarui}` : '';
   buildFilters(); initCharts(); render();
-  if (location.hash) openDetail(decodeURIComponent(location.hash.slice(1)), false);
+  if (location.hash) route();
 })();
 </script>
 </body>

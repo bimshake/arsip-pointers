@@ -1,26 +1,28 @@
 {
  "meta": {
   "diperbarui": "2026-12-03",
-  "sumber": "Dokumen bahan pimpinan (talking points, briefing sheet, bahan paparan) yang dihimpun Perpustakaan Kemenkes",
+  "folder_arsip": "https://drive.google.com/drive/folders/19Lme4iwrvJUvStJlInCKSJkzlMtvFsDR",
+  "sumber": "Dokumen bahan pimpinan (pointers, brief, bahan paparan) yang dihimpun Perpustakaan Kemenkes",
   "catatan": "Isi merupakan bahan persiapan pimpinan, bukan transkrip pernyataan."
  },
  "data": [
   {
    "kode": "PTR-45996-01-003",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2025-12-05",
    "tahun": "2025",
+   "bulan": "Desember",
    "waktu": "15.30–16.30 WIB",
    "nama": "Temu Media Penanganan Kesehatan Bencana Hidrometeorologi di Aceh, Sumatera Utara, dan Sumatera Barat",
-   "jenis": "Konferensi Pers",
+   "jenis": "Press Conference",
    "pengundang": "Kementerian Kesehatan",
    "mode": "Luring",
-   "lokasi": "Belum diketahui",
+   "lokasi": "-",
    "pimpinan": "Wakil Menteri Kesehatan II",
    "pimpinan_ket": "Tertulis pada susunan acara",
-   "jenis_dokumen": "Briefing Sheet",
+   "jenis_dokumen": "Brief",
    "versi": "V1",
-   "file": "V1_Briefing Sheet_51225_Temu Media_Bencana",
-   "pendukung": [],
    "unit": [
     "Pusat Krisis Kesehatan",
     "Dit. Surveilans dan Karantina Kesehatan",
@@ -42,31 +44,29 @@
    "kata": [
     "bencana hidrometeorologi",
     "pengungsian",
-    "logistik kesehatan",
-    "KLB campak"
-   ]
+    "logistik kesehatan"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1hJCrNdqzkItvSd02bGzd__mlp2Gla1II",
+   "dokumen": []
   },
   {
    "kode": "PTR-46086-01-007",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-03-05",
    "tahun": "2026",
+   "bulan": "Maret",
    "waktu": "",
    "nama": "Penandatanganan SKB tentang Pencegahan dan Penanganan Kesehatan Jiwa Anak",
-   "jenis": "Konferensi Pers",
+   "jenis": "Press Conference",
    "pengundang": "Lintas kementerian/lembaga",
    "mode": "Luring",
    "lokasi": "Jakarta",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Disimpulkan dari isi sambutan; nama tidak tertulis",
-   "jenis_dokumen": "Talking Point",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_05032026_SKB Kesehatan Jiwa.docx",
-   "pendukung": [
-    "V11_05032026_SKB Kesehatan Jiwa.pptx (bahan paparan)"
-   ],
-   "unit": [
-    "Belum tercantum"
-   ],
+   "unit": [],
    "topik": [
     "Kesehatan Jiwa",
     "Kesehatan Anak & Remaja"
@@ -83,14 +83,75 @@
    "kata": [
     "SKB 9 K/L",
     "healing119.id",
-    "P3LP",
-    "pengasuhan positif"
+    "P3LP"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1_M8ZHckW2vGTonzwHh2KBQheafY-SCpG",
+   "dokumen": [
+    {
+     "nama": "V1_05032026_SKB Kesehatan Jiwa.docx",
+     "url": "https://drive.google.com/file/d/1G9Wr1-du-xsFAYoUx2dpCPHZWkbs-gAd/view",
+     "peran": "Dokumen utama"
+    },
+    {
+     "nama": "V11_05032026_SKB Kesehatan Jiwa.pptx",
+     "url": "https://drive.google.com/file/d/1WZvcVyB6YDb9dMRxgG5l7bPaJWMM2rq1/view",
+     "peran": "Bahan paparan"
+    }
+   ]
+  },
+  {
+   "kode": "PTR-46177-01-008",
+   "status": "Draft",
+   "catatan_status": "Versi V0; banyak jawaban (Hantavirus, profil Menkes) masih kosong.",
+   "tanggal": "2026-06-04",
+   "tahun": "2026",
+   "bulan": "Juni",
+   "waktu": "",
+   "nama": "Wawancara Podcast Deep Talk iNews",
+   "jenis": "Wawancara Media",
+   "pengundang": "iNews",
+   "mode": "",
+   "lokasi": "-",
+   "pimpinan": "Menteri Kesehatan",
+   "pimpinan_ket": "Tertulis pada daftar pertanyaan",
+   "jenis_dokumen": "Pointers",
+   "versi": "V0",
+   "unit": [
+    "Rokominfo"
+   ],
+   "topik": [
+    "Hoaks & Komunikasi Publik",
+    "Kesiapsiagaan Wabah",
+    "Farmasi & Logistik"
+   ],
+   "ringkasan": "Wawancara podcast tentang Hantavirus, kesiapsiagaan wabah, hoaks kesehatan, dan profil Menteri Kesehatan. Sebagian besar jawaban belum terisi.",
+   "arahan": [
+    "Hoaks kesehatan berbahaya karena mengubah perilaku masyarakat; pengendaliannya lewat komunikasi yang cepat, transparan, dan berbasis bukti.",
+    "Hantavirus bukan isu baru; kebijakan Kemenkes berpijak pada bukti ilmiah, bukan spekulasi.",
+    "Data Komdigi Agustus 2018–Mei 2026: 16.625 hoaks teridentifikasi, isu kesehatan terbanyak ketiga (2.596).",
+    "Konflik global belum berdampak langsung pada harga obat; stok bahan baku industri farmasi rata-rata 6–12 bulan."
+   ],
+   "kata": [
+    "Hantavirus",
+    "infodemic",
+    "hoaks"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/196f0ranUFt5xZ0pc7WaOZNaPBnCtJri2",
+   "dokumen": [
+    {
+     "nama": "V0_04062026_Wawancara Podcast Deep Talk iNews.docx",
+     "url": "https://drive.google.com/file/d/1sU7kIsto8_xTXfH-OCftN9Q8tbCdJ3Zs/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46191-01-009",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-06-18",
    "tahun": "2026",
+   "bulan": "Juni",
    "waktu": "16.45–17.30 WIB",
    "nama": "Wawancara CNBC Indonesia: Strategi Sektor Kesehatan Menopang Asta Cita",
    "jenis": "Wawancara Media",
@@ -99,10 +160,8 @@
    "lokasi": "Ruang Kartini",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Tertulis pada latar belakang kegiatan",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_180626_Talking Points Wawancara CNBC.docx",
-   "pendukung": [],
    "unit": [
     "Dit. PM",
     "Pusbikes",
@@ -129,14 +188,72 @@
    "kata": [
     "Asta Cita",
     "Indonesia Emas 2045",
-    "PHTC",
-    "dokter spesialis"
+    "PHTC"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1QWm0Z24niQRGR952DiL5kvbW6-pmrm03",
+   "dokumen": [
+    {
+     "nama": "V1_18062026_Talking Points Wawancara CNBC.docx",
+     "url": "https://drive.google.com/file/d/1yRj197j6w-dXOrkYhBrBV9KZT-k_RdGt/view",
+     "peran": "Dokumen utama"
+    }
+   ]
+  },
+  {
+   "kode": "PTR-46232-01-010",
+   "status": "Draft",
+   "catatan_status": "Versi V0; beberapa jawaban masih \"Xxxxx\". Wawancara ini tampaknya dilanjutkan pada dokumen V1 tanggal 5 Agustus 2026.",
+   "tanggal": "2026-07-29",
+   "tahun": "2026",
+   "bulan": "Juli",
+   "waktu": "13.15–14.00 WIB",
+   "nama": "Wawancara Khusus Media Indonesia",
+   "jenis": "Wawancara Media",
+   "pengundang": "Media Indonesia",
+   "mode": "Luring",
+   "lokasi": "Ruang Kartini",
+   "pimpinan": "Belum diketahui",
+   "pimpinan_ket": "Tidak tertulis pada dokumen",
+   "jenis_dokumen": "Pointers",
+   "versi": "V0",
+   "unit": [
+    "Dit. Produksi dan Distribusi Farmasi",
+    "Rokom"
+   ],
+   "topik": [
+    "Tuberkulosis",
+    "Cek Kesehatan Gratis",
+    "Rumah Sakit & Daerah 3T",
+    "SDM Kesehatan",
+    "Teknologi Kesehatan"
+   ],
+   "ringkasan": "Wawancara untuk edisi khusus Hari Kemerdekaan RI ke-81. Beberapa jawaban masih berisi penanda \"Xxxxx\".",
+   "arahan": [
+    "Penemuan kasus TB melalui tracing terintegrasi CKG dan pelibatan komunitas.",
+    "Rantai pasok OAT dan TCM dijaga lewat forecasting, buffer stock pusat, dan pemantauan SMILE/SITB.",
+    "Tunjangan khusus dokter spesialis di DTPK diberikan kepada 1.387 orang (Januari–Mei 2026)."
+   ],
+   "kata": [
+    "OAT",
+    "TCM",
+    "DTPK"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1d13TsV_Xp2R45uXTGG5eTE_lYNYLed4a",
+   "dokumen": [
+    {
+     "nama": "V0_28072026_Wawancara Khusus Media Indonesia.docx",
+     "url": "https://drive.google.com/file/d/1ik09OZwPGYfJfAgsoLsqgOk5yrjClaWQ/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46238-01-011",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-08-04",
    "tahun": "2026",
+   "bulan": "Agustus",
    "waktu": "12.00–13.30 WIB",
    "nama": "Media Briefing Capaian Cek Kesehatan Gratis dan Lomba Jurnalistik",
    "jenis": "Media Briefing",
@@ -145,12 +262,8 @@
    "lokasi": "Ruang 215",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Tertulis: \"Pointers Menteri Kesehatan\"",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V5",
-   "file": "V5_040826_Media Briefing.docx",
-   "pendukung": [
-    "V3_040826_Media_Briefing.pptx (bahan paparan)"
-   ],
    "unit": [
     "Dit. Takel PKP",
     "Dit. Promkeskom"
@@ -170,15 +283,29 @@
    "kata": [
     "CKG",
     "SATUSEHAT",
-    "hipertensi",
-    "diabetes",
-    "lomba jurnalistik"
+    "hipertensi"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/160YU8IqHEEIuLa89pwzMYQEtuOp9No_B",
+   "dokumen": [
+    {
+     "nama": "V5_04082026_Media Briefing.docx",
+     "url": "https://drive.google.com/file/d/14nk3oZdFwfVai5bCvu153HKnkZWoe0Fq/view",
+     "peran": "Dokumen utama"
+    },
+    {
+     "nama": "V3_04082026_Media Briefing (Paparan).pptx",
+     "url": "https://drive.google.com/file/d/1yeBO4jI-6KS_AybgWV8o8Xl3HABApiaF/view",
+     "peran": "Bahan paparan"
+    }
    ]
   },
   {
    "kode": "PTR-46239-01-012",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-08-05",
    "tahun": "2026",
+   "bulan": "Agustus",
    "waktu": "14.00–15.00 WIB",
    "nama": "Wawancara Media Indonesia Edisi Khusus Hari Kemerdekaan",
    "jenis": "Wawancara Media",
@@ -187,10 +314,8 @@
    "lokasi": "Ruang Kerja Wamenkes",
    "pimpinan": "Wakil Menteri Kesehatan",
    "pimpinan_ket": "Disimpulkan dari lokasi (Ruang Kerja Wamenkes); Wamenkes I/II tidak disebut",
-   "jenis_dokumen": "Briefing Sheet",
+   "jenis_dokumen": "Brief",
    "versi": "V1",
-   "file": "V1_05082026_BS Wawancara Media Indonesia Edisi Khusus Hari Kemerdekaan.docx",
-   "pendukung": [],
    "unit": [
     "Dit. PM"
    ],
@@ -212,30 +337,35 @@
    "kata": [
     "Desa Siaga TB",
     "CKG+",
-    "perundungan PPDS",
-    "SATUSEHAT",
-    "telemedisin"
+    "perundungan PPDS"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1xffVhAhWITJlUHhmvyJLFDQuzipiks75",
+   "dokumen": [
+    {
+     "nama": "V1_05082026_BS Wawancara Media Indonesia_Edisi Khusus Hari Kemerdekaan.docx",
+     "url": "https://drive.google.com/file/d/10NduUNZ-hdUU2dOXuyrn_1g6yOtJaHpS/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46286-01-013",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-09-21",
    "tahun": "2026",
+   "bulan": "September",
    "waktu": "",
    "nama": "Narasumber Selamat Pagi Indonesia Metro TV: Kasus Influenza Naik",
    "jenis": "Wawancara Media",
    "pengundang": "Metro TV",
-   "mode": "Belum diketahui",
-   "lokasi": "Belum diketahui",
+   "mode": "",
+   "lokasi": "-",
    "pimpinan": "Wakil Menteri Kesehatan",
    "pimpinan_ket": "Tertulis \"Wakil Menteri Kesehatan\"; Wamenkes I/II tidak disebut",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V2",
-   "file": "V2_210926_Selamat Pagi Indonesia Metro TV.docx",
-   "pendukung": [],
-   "unit": [
-    "Belum tercantum"
-   ],
+   "unit": [],
    "topik": [
     "Influenza & Penyakit Pernapasan",
     "Surveilans Penyakit"
@@ -251,15 +381,65 @@
    "kata": [
     "influenza A",
     "H1N1",
-    "ILI",
-    "SARI",
-    "A-B-C-D"
+    "ILI"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1dwItAPq8KyBsvoIzf8G1ib_xgQL0FXtv",
+   "dokumen": [
+    {
+     "nama": "V2_21092026_Selamat Pagi Indonesia Metro TV.docx",
+     "url": "https://drive.google.com/file/d/1OJzCYueqmZV5X8kkc2aGmP-hRZUcOYl0/view",
+     "peran": "Dokumen utama"
+    }
+   ]
+  },
+  {
+   "kode": "PTR-46290-01-014",
+   "status": "Draft",
+   "catatan_status": "Berstatus DRAFT; bagian temuan kunjungan masih berupa placeholder \"[DIISI SETELAH KUNJUNGAN]\".",
+   "tanggal": "2026-09-25",
+   "tahun": "2026",
+   "bulan": "September",
+   "waktu": "",
+   "nama": "Doorstop Media Advokasi Uji Coba RBKP, iDRG, dan KRIS dalam Transformasi JKN",
+   "jenis": "Doorstop",
+   "pengundang": "Kementerian Kesehatan",
+   "mode": "Luring",
+   "lokasi": "Bandung",
+   "pimpinan": "Belum diketahui",
+   "pimpinan_ket": "Tidak tertulis pada dokumen",
+   "jenis_dokumen": "Pointers",
+   "versi": "V2",
+   "unit": [],
+   "topik": [
+    "Transformasi JKN"
+   ],
+   "ringkasan": "Pegangan doorstop kunjungan dan audiensi persiapan piloting Transformasi JKN bersama DJSN dan BPJS Kesehatan di Bandung.",
+   "arahan": [
+    "Piloting Transformasi JKN dilaksanakan di Bandung, Makassar, Tulungagung, dan Muara Enim.",
+    "Tiga perubahan utama: RBKP (rujukan sesuai kemampuan layanan), KRIS (standar rawat inap), dan iDRG (sistem pembayaran rumah sakit).",
+    "Transformasi tidak terburu-buru: diuji, didengar masukannya, lalu diperbaiki sebelum diterapkan nasional."
+   ],
+   "kata": [
+    "RBKP",
+    "KRIS",
+    "iDRG"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1B8dCR9G9l3a4ZK2E-XiqbdzLaQ6zNNmr",
+   "dokumen": [
+    {
+     "nama": "V2_22092026_Pegangan Doorstop Pimpinan (Draft).docx",
+     "url": "https://drive.google.com/file/d/1-XFEceck2ct3AB8BLdAgYdF2XLZPJxai/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46300-01-015",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-10-05",
    "tahun": "2026",
+   "bulan": "Oktober",
    "waktu": "14.45–15.30 WIB",
    "nama": "Wawancara Reuters: Pencalonan Dirjen WHO dan Program Kemenkes",
    "jenis": "Wawancara Media",
@@ -268,10 +448,8 @@
    "lokasi": "Ruang Kartini",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Tertulis di jawaban (\"Sebagai Menteri Kesehatan, saya…\")",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_051026_Talking Points Wawancara Reuters.pdf",
-   "pendukung": [],
    "unit": [
     "Dit. PTM",
     "Dit. Kesling",
@@ -297,14 +475,24 @@
    "kata": [
     "Dirjen WHO",
     "Nutri-Level",
-    "cukai rokok",
-    "MBG"
+    "cukai rokok"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1WmblME-PHE3yUt1nWaiVkg8UpMaFgR5t",
+   "dokumen": [
+    {
+     "nama": "V1_05102026_Talking Points Wawancara Reuters.pdf",
+     "url": "https://drive.google.com/file/d/1S2u1lzk_m5t6aOcoIIMku2Xkv3z-KVdf/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46302-01-016",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-10-07",
    "tahun": "2026",
+   "bulan": "Oktober",
    "waktu": "15.15–16.00 WIB",
    "nama": "Wawancara Kompas: Pencalonan Direktur Jenderal WHO",
    "jenis": "Wawancara Media",
@@ -313,10 +501,8 @@
    "lokasi": "Ruang Kartini",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Tertulis di jawaban (\"Sebagai Menteri Kesehatan, saya…\")",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_07102026_Wawancara Kompas.docx",
-   "pendukung": [],
    "unit": [
     "Paskal"
    ],
@@ -334,14 +520,24 @@
    "kata": [
     "Dirjen WHO",
     "Healthy Long Lives for All",
-    "Pandemic Fund",
-    "kemandirian vaksin"
+    "Pandemic Fund"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/11O1EckTcg36ONZ9ojp1jzgvvtnrKA1r1",
+   "dokumen": [
+    {
+     "nama": "V1_07102026_Wawancara Kompas.docx",
+     "url": "https://drive.google.com/file/d/1-jjXrGzTZjVD7hrdGPuQoESoqLi0U_9m/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46311-01-017",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-10-16",
    "tahun": "2026",
+   "bulan": "Oktober",
    "waktu": "10.30–11.15 WIB",
    "nama": "Wawancara Kompas: Dua Tahun Program Prioritas Kesehatan",
    "jenis": "Wawancara Media",
@@ -350,10 +546,8 @@
    "lokasi": "Kantor Kemenkes",
    "pimpinan": "Belum diketahui",
    "pimpinan_ket": "Tidak tertulis pada dokumen",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_16102026_Wawancara Kompas.docx",
-   "pendukung": [],
    "unit": [
     "Dit. PTM",
     "Dit. Fasmut PKP",
@@ -379,15 +573,24 @@
    "kata": [
     "Quick Win",
     "RSUD PHTC",
-    "RSPPU",
-    "TPT",
-    "revitalisasi Puskesmas"
+    "RSPPU"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1l7_m0gF-DDQSfsk8YPMcrUDXTWupzyYD",
+   "dokumen": [
+    {
+     "nama": "V1_16102026_Wawancara Kompas.docx",
+     "url": "https://drive.google.com/file/d/1NXvEwbsCPQDokYqts3cR3DJ5gIMd7cjj/view",
+     "peran": "Dokumen utama"
+    }
    ]
   },
   {
    "kode": "PTR-46328-01-018",
+   "status": "Final",
+   "catatan_status": "",
    "tanggal": "2026-11-02",
    "tahun": "2026",
+   "bulan": "November",
    "waktu": "13.00–13.45 WIB",
    "nama": "Wawancara AFP (Agence France-Presse): Pencalonan Dirjen WHO",
    "jenis": "Wawancara Media",
@@ -396,10 +599,8 @@
    "lokasi": "Ruang Kartini",
    "pimpinan": "Menteri Kesehatan",
    "pimpinan_ket": "Disimpulkan dari isi (pencalonan Dirjen WHO); nama tidak tertulis",
-   "jenis_dokumen": "Talking Points",
+   "jenis_dokumen": "Pointers",
    "versi": "V1",
-   "file": "V1_02112026_Wawancara AFP Agence France-Presse.docx",
-   "pendukung": [],
    "unit": [
     "Pusat Krisis Kesehatan"
    ],
@@ -419,9 +620,58 @@
    "kata": [
     "Dirjen WHO",
     "kabut asap",
-    "rumah oksigen",
-    "ISPA",
-    "vaccine hesitancy"
+    "rumah oksigen"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1RO0xXPCY5tNhC-eUCJS9YF6cPcLA75vd",
+   "dokumen": [
+    {
+     "nama": "V1_02112026_Wawancara AFP (Agence France-Presse).docx",
+     "url": "https://drive.google.com/file/d/1ZINvF66PblCWS_92y5fgR3y_9Iu5_J1p/view",
+     "peran": "Dokumen utama"
+    }
+   ]
+  },
+  {
+   "kode": "PTR-46351-01-019",
+   "status": "Final",
+   "catatan_status": "",
+   "tanggal": "2026-11-25",
+   "tahun": "2026",
+   "bulan": "November",
+   "waktu": "",
+   "nama": "Talk Show Delta FM: Hari AIDS Sedunia",
+   "jenis": "Wawancara Media",
+   "pengundang": "Delta FM",
+   "mode": "",
+   "lokasi": "-",
+   "pimpinan": "Wakil Menteri Kesehatan",
+   "pimpinan_ket": "Tertulis \"Wakil Menteri Kesehatan\"; Wamenkes I/II tidak disebut",
+   "jenis_dokumen": "Pointers",
+   "versi": "V0",
+   "unit": [],
+   "topik": [
+    "HIV/AIDS",
+    "Tuberkulosis"
+   ],
+   "ringkasan": "Talk show radio Hari AIDS Sedunia (taping 25 November, siar 3 Desember 2026) tentang target Ending AIDS 2030.",
+   "arahan": [
+    "Target 95-95-95 pada 2030; tahun 2026 baru 76% ODHIV tahu statusnya, 66% menjalani pengobatan, dan 56% mencapai supresi virus.",
+    "Fokus 2027: perluasan tes HIV termasuk oral fluid test, percepatan inisiasi ARV, dan penguatan retensi pengobatan.",
+    "Layanan TB-HIV satu alur di Puskesmas agar pasien tidak berpindah-pindah poli dan terhindar dari stigma.",
+    "Tidak boleh ada diskriminasi terhadap ODHIV di fasilitas kesehatan; pengaduan wajib ditindaklanjuti."
+   ],
+   "kata": [
+    "Ending AIDS 2030",
+    "95-95-95",
+    "ARV"
+   ],
+   "folder_url": "https://drive.google.com/drive/folders/1IW7Ww1FYgwXy4CSr9yzhpMqK6439fk6U",
+   "dokumen": [
+    {
+     "nama": "V0_25112026_Delta FM Hari AIDS Sedunia.docx",
+     "url": "https://drive.google.com/file/d/1Q-gRuU02ioCv3pAUgnvTdbcO58PqD30r/view",
+     "peran": "Dokumen utama"
+    }
    ]
   }
  ]
