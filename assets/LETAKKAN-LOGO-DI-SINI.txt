@@ -1,0 +1,4 @@
+Simpan file logo resmi Kementerian Kesehatan (versi horizontal, latar transparan) di folder ini
+dengan nama: logo-kemenkes.png
+Gunakan file master dari Pedoman Identitas Kemenkes. Jangan ubah warna, proporsi, atau komposisinya.
+Selama file belum ada, header menampilkan tulisan "Kementerian Kesehatan" sebagai pengganti.
